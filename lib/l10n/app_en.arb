@@ -1,0 +1,96 @@
+{
+  "@@locale": "en",
+  "appTitle": "Batch 22, College of Medicine, University of Diyala",
+  "emailLabel": "Email",
+  "emailHint": "Enter email",
+  "passwordLabel": "Password",
+  "passwordHint": "Enter password",
+  "loginButton": "Log in",
+  "emailRequired": "Please enter your email",
+  "emailInvalid": "Please enter a valid email",
+  "passwordRequired": "Password is required",
+  "passwordMinLength": "Password must be at least 8 characters",
+  "connectionTimedOut": "Connection timed out. Please try again.",
+  "invalidLoginCredentials": "Invalid login credentials. Please check your email and password.",
+  "unexpectedError": "An unexpected error occurred. Please try again.",
+  "chooseSubject": "Choose subject",
+  "mustChooseSubject": "You must choose a subject",
+  "uploadGrades": "Upload grades",
+  "settingsTitle": "Settings",
+  "generalSection": "General",
+  "languageLabel": "Language",
+  "arabicLanguage": "Arabic",
+  "darkModeLabel": "Dark mode",
+  "changeCourse": "Change course",
+  "accountSection": "Account",
+  "changePassword": "Change password",
+  "otherSection": "Other",
+  "aboutPlatform": "About the platform",
+  "logout": "Log out",
+  "chooseCourse": "Choose course",
+  "passwordChangedSuccess": "Password changed successfully",
+  "changePasswordTitle": "Change password",
+  "enterNewPasswordDescription": "Enter the new password for your account.",
+  "newPasswordLabel": "New password",
+  "confirmNewPasswordLabel": "Confirm new password",
+  "confirmPasswordRequired": "Please confirm the password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "saveChanges": "Save changes",
+  "subjectsTitle": "Subjects",
+  "continuousAssessmentMissing": "Continuous assessment has not been added for this subject.",
+  "subjectDataLoadError": "An error occurred while loading the subject data.",
+  "noMidterms": "No midterms.",
+  "theoryLabel": "Theory",
+  "practicalLabel": "Practical",
+  "midtermOrdinal": "{ordinal} midterm",
+  "@midtermOrdinal": {
+    "placeholders": {
+      "ordinal": {
+        "type": "String"
+      }
+    }
+  },
+  "midtermsAvg": "Midterms average: {avg}%",
+  "@midtermsAvg": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      }
+    }
+  },
+  "greeting": "Hello, ",
+  "theoryScoreLabel": "Theory score",
+  "practicalScoreLabel": "Practical score",
+  "finalAssessment": "Final assessment",
+  "courseLabel": "{termName} course",
+  "@courseLabel": {
+    "placeholders": {
+      "termName": {
+        "type": "String"
+      }
+    }
+  },
+  "adminTitle": "admin",
+  "others": "Others",
+  "noItemsAvailable": "No items available.",
+  "hello": "Hello",
+  "subjectDetailsTabMidterms": "Midterms",
+  "subjectDetailsTabAssessment": "Assessment",
+  "loadingSubjectData": "Loading subject data...",
+  "loginSuccess": "Logged in successfully",
+  "changeLanguage": "Change language",
+  "arabic": "Arabic",
+  "english": "English",
+  "joinPrivateTitle": "Make your grades private",
+  "firstOrdinal": "First",
+  "secondOrdinal": "Second",
+  "thirdOrdinal": "Third",
+  "fourthOrdinal": "Fourth",
+  "fifthOrdinal": "Fifth",
+  "sixthOrdinal": "Sixth",
+  "seventhOrdinal": "Seventh",
+  "eighthOrdinal": "Eighth",
+  "ninthOrdinal": "Ninth",
+  "tenthOrdinal": "Tenth"
+}
+

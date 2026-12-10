@@ -1,0 +1,4 @@
+enum Term{
+  first,
+  second
+}

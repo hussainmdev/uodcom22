@@ -1,0 +1,77 @@
+name: Build and Deploy Flutter Web
+
+on:
+  push:
+    branches: [ main, dev ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  # --------------------------------------------------
+  # 1. DEVELOPMENT DEPLOYMENT (Pushes to ANOTHER Repo)
+  # --------------------------------------------------
+  build-and-deploy-dev:
+    if: github.ref_name == 'dev'
+    runs-on: ubuntu-latest
+    environment: dev
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Install Java & Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+
+      - name: Create Dev Env File
+        run: |
+          echo "SUPABASE_URL=${{ secrets.SUPABASE_URL_DEV }}" > env
+          echo "SUPABASE_PUBLISHABLE_KEY=${{ secrets.SUPABASE_PUBLISHABLE_KEY_DEV }}" >> env
+
+      - name: Build Web App
+        run: flutter build web --dart-define=APP_ENV=dev
+
+      - name: Deploy to Dev Repo
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          token: ${{ secrets.DEPLOY_TOKEN }}
+          repository-name: ${{ secrets.DEV_PAGE_REPO}}
+          branch: main
+          folder: build/web
+
+
+  # --------------------------------------------------
+  # 2. PRODUCTION DEPLOYMENT
+  # --------------------------------------------------
+  build-and-deploy-prod:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    environment: main              # Pulls "main" Environment Secrets
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Install Java & Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+
+      - name: Create Prod Env File
+        run: |
+          echo "SUPABASE_URL=${{ secrets.SUPABASE_URL }}" > env
+          echo "SUPABASE_PUBLISHABLE_KEY=${{ secrets.SUPABASE_PUBLISHABLE_KEY}}" >> env
+
+      - name: Build Web App
+        run: flutter build web --dart-define=APP_ENV=production
+
+      - name: Deploy to Prod Repo
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: build/web
+          single-commit: true

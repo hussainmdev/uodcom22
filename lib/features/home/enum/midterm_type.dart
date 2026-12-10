@@ -1,0 +1,1 @@
+enum MidtermType { practical, theory }

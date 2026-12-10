@@ -1,0 +1,96 @@
+{
+  "@@locale": "ar",
+  "appTitle": "دفعة 22 كلية الطب جامعة ديالى",
+  "emailLabel": "البريد الالكتروني",
+  "emailHint": "ادخل البريد الالكتروني",
+  "passwordLabel": "الرقم السري",
+  "passwordHint": "ادخل الرقم السري",
+  "loginButton": "تسجيل الدخول",
+  "emailRequired": "الرجاء إدخال الايميل",
+  "emailInvalid": "الرجاء إدخال ايميل صحيح",
+  "passwordRequired": "كلمة المرور مطلوبة",
+  "passwordMinLength": "كلمة المرور يجب أن تكون على الأقل 8 أحرف",
+  "connectionTimedOut": "انتهت مهلة الاتصال بالخادم. يرجى المحاولة مرة أخرى.",
+  "invalidLoginCredentials": "بيانات تسجيل الدخول غير صحيحة. يرجى التحقق من البريد الإلكتروني وكلمة المرور.",
+  "unexpectedError": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+  "chooseSubject": "اختر المادة",
+  "mustChooseSubject": "يجب اختيار مادة",
+  "uploadGrades": "ارفع الدرجات",
+  "settingsTitle": "الإعدادات",
+  "generalSection": "عام",
+  "languageLabel": "اللغة",
+  "arabicLanguage": "العربية",
+  "darkModeLabel": "الوضع الليلي",
+  "changeCourse": "تغيير الكورس",
+  "accountSection": "الحساب",
+  "changePassword": "تغيير كلمة المرور",
+  "otherSection": "أخرى",
+  "aboutPlatform": "حول المنصة",
+  "logout": "تسجيل الخروج",
+  "chooseCourse": "اختر الكورس",
+  "passwordChangedSuccess": "تم تغيير كلمة المرور بنجاح",
+  "changePasswordTitle": "تغيير كلمة المرور",
+  "enterNewPasswordDescription": "أدخل كلمة المرور الجديدة لحسابك.",
+  "newPasswordLabel": "كلمة المرور الجديدة",
+  "confirmNewPasswordLabel": "تأكيد كلمة المرور الجديدة",
+  "confirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+  "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+  "saveChanges": "حفظ التغييرات",
+  "subjectsTitle": "المواد",
+  "continuousAssessmentMissing": "لم يتم اضافة السعي لهذه المادة.",
+  "subjectDataLoadError": "حدث خطأ أثناء تحميل بيانات المادة.",
+  "noMidterms": "لا توجد مدات.",
+  "theoryLabel": "النظري",
+  "practicalLabel": "العملي",
+  "midtermOrdinal": "المد {ordinal}",
+  "@midtermOrdinal": {
+    "placeholders": {
+      "ordinal": {
+        "type": "String"
+      }
+    }
+  },
+    "midtermsAvg": "متوسط المدات :  %{avg}",
+  "@midtermsAvg": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      }
+    }
+  },
+  "others": "أخرى",
+  "noItemsAvailable": "لا توجد درجات متاحة.",
+  "greeting": "مرحباً، ",
+  "theoryScoreLabel": "درجة النظري",
+  "practicalScoreLabel": "درجة العملي",
+  "finalAssessment": "السعي النهائي",
+  "courseLabel": "الكورس {termName}",
+  "@courseLabel": {
+    "placeholders": {
+      "termName": {
+        "type": "String"
+      }
+    }
+  },
+  "adminTitle": "مركز التحكم",
+  "hello": "مرحباً",
+  "subjectDetailsTabMidterms": "المدات",
+  "subjectDetailsTabAssessment": "السعي",
+  "loadingSubjectData": "جارٍ تحميل بيانات المادة...",
+  "loginSuccess": "تم تسجيل الدخول بنجاح",
+  "changeLanguage": "تغيير اللغة",
+  "arabic": "العربية",
+  "english": "الإنجليزية",
+  "joinPrivateTitle": "اجعل درجاتك خاصة",
+  "firstOrdinal": "الأول",
+  "secondOrdinal": "الثاني",
+  "thirdOrdinal": "الثالث",
+  "fourthOrdinal": "الرابع",
+  "fifthOrdinal": "الخامس",
+  "sixthOrdinal": "السادس",
+  "seventhOrdinal": "السابع",
+  "eighthOrdinal": "الثامن",
+  "ninthOrdinal": "التاسع",
+  "tenthOrdinal": "العاشر"
+}
+
