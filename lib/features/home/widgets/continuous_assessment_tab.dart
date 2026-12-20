@@ -55,7 +55,7 @@ class ContinuousAssessmentTab extends StatelessWidget {
               children: [
                 AssessmentTotalCard(
                   score: continuousAssessment!.score ?? 0,
-                  maxScore: 40,
+                  maxScore: continuousAssessment!.maxScore ?? 0,
                 ),
 
                 if (theoryScore != null)

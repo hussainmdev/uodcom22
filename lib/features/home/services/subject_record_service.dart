@@ -115,6 +115,7 @@ class SubjectRecordService {
 
               return ContinuousAssessment(
                 id: continuousAssessment['id'],
+                maxScore: (continuousAssessment['max_score'] as num?)?.toDouble(),
                 score: (scoreEntry['score'] as num?)?.toDouble(),
                 theoryScore: (scoreEntry['theory_score'] as num?)?.toDouble(),
                 practicalScore: (scoreEntry['practical_score'] as num?)

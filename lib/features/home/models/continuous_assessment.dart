@@ -12,5 +12,6 @@ abstract class ContinuousAssessment with _$ContinuousAssessment {
     double? theoryMaxScore,
     double? practicalMaxScore,
     double? score,
+    double? maxScore,
   }) = _ContinuousAssessment;
 }
